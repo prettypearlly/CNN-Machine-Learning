@@ -1,0 +1,10 @@
+# Entorno virtual
+venv
+
+# Resultados
+outs
+
+
+# Carpeta datasets
+datasets/*
+!datasets/.gitkeep
